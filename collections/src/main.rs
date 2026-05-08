@@ -1,3 +1,5 @@
+use std::collections::HashMap;
+
 fn main() {
     let mut v: Vec<i32> = Vec::new();
     v.push(5);
@@ -50,5 +52,15 @@ fn main() {
 
     for c in hello.chars() {
         println!("{c}")
+    }
+
+    let mut scores = HashMap::new();
+
+    scores.insert("abc".to_string(), 10);
+    scores.insert(String::from("Blue"), 10);
+    scores.insert(String::from("Yellow"), 50);
+
+    for (key, value) in &scores {
+        println!("{key}: {value}");
     }
 }
