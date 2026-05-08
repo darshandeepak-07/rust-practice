@@ -37,4 +37,18 @@ fn main() {
         *i += 10;
         println!("{i}")
     }
+
+    // Strings....
+    let hello1 = "Здравствуйте";
+
+    // throws error
+    //let answer = &hello1[0];
+
+    let hello = String::from("नमस्ते");
+
+    println!("{:?}", hello.as_bytes());
+
+    for c in hello.chars() {
+        println!("{c}")
+    }
 }
